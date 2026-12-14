@@ -2,13 +2,17 @@
 
 A personal portfolio focused on .NET development, API integration and mobile experiences.
 
-![Portfolio homepage](docs/screenshots/portfolio-cover.png)
+![Actual portfolio interaction recording](docs/screenshots/portfolio-motion.gif)
+
+[Static homepage preview](docs/screenshots/portfolio-cover.png) · [Mobile preview](docs/screenshots/portfolio-mobile.png)
+
+![Wuduh interface gallery with fictional demonstration records](docs/screenshots/portfolio-interface-gallery.png)
 
 ## Experience and personal work
 
-Professional experience is described at an industry level, with no employer or client identities. Four personal projects have dedicated case studies: Commerce, Task Management, Weather and Wuduh. Public web samples use clearly labelled demonstration modes; the private mobile project has no embedded source or private application captures.
+Professional experience is described at an industry level, with no employer or client identities. Four personal projects have dedicated case studies: Commerce, Task Management, Weather and Wuduh. Public web samples use clearly labelled demonstration modes; the private mobile project is illustrated with real interface captures containing fictional demonstration records. Its application source and personal records are not embedded.
 
-The interface includes project filters, accessible case-study dialogs, an interactive delivery process, a persistent light/dark theme, keyboard focus and reduced-motion support.
+The interface includes an animated systems illustration with three interactive workflows, an experience explorer, a four-screen mobile gallery with keyboard-accessible previews, scroll reveals, reading progress, project filters and case-study dialogs. Light/dark preference and motion controls persist locally, and reduced-motion settings are respected.
 
 ## Source
 
