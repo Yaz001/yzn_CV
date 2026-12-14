@@ -16,11 +16,13 @@ def run(page, base):
     expect(page.locator('#case-dialog')).not_to_be_visible()
     page.get_by_role('button',name='All projects').click()
     assert page.locator('.project-image img').evaluate_all('(images)=>images.every(i=>i.complete&&i.naturalWidth>0)')
-    page.get_by_role('button',name='Use dark theme').click()
-    expect(page.locator('body')).to_have_attribute('data-theme','dark')
+    initial=page.locator('body').get_attribute('data-theme')
+    target='light' if initial=='dark' else 'dark'
+    page.get_by_role('button',name='Use '+target+' theme').click()
+    expect(page.locator('body')).to_have_attribute('data-theme',target)
     page.reload(wait_until='networkidle')
-    expect(page.locator('body')).to_have_attribute('data-theme','dark')
-    page.get_by_role('button',name='Use light theme').click()
+    expect(page.locator('body')).to_have_attribute('data-theme',target)
+    page.get_by_role('button',name='Use '+initial+' theme').click()
     for width in [360,390,768,1440]:
         page.set_viewport_size({'width':width,'height':900});check_layout(page)
     page.goto(base+'/projects.html',wait_until='networkidle')

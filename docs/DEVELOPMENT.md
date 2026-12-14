@@ -2,13 +2,15 @@
 
 The portfolio website contains professional experience, selected personal work,
 case studies and interactive product presentations. Project-specific galleries
-are maintained within the project presentation; the root README introduces Yazan.
+are maintained in `projects.html`; the homepage uses brief project cards and
+focuses on Yazan’s professional experience. The root README introduces Yazan.
 
 ## Source
 
 - `index.html`, `projects.html`: homepage and selected-project directory.
 - `style.css`, `script.js`: base styles, project filtering and case-study dialogs.
 - `motion.css`, `motion.js`: motion preferences, workflow illustration, expertise explorer and gallery dialogs.
+- `cosmic.css`, `cosmic.js`: the space visual identity, decorative star field, scene motion and responsive hero.
 - `assets/work/`: personal-project visual assets.
 - `downloads/`: the web CV, without employer identity or telephone number. The complete professional CV is maintained separately.
 - `demos/`: browser demonstrations with fictional local records.

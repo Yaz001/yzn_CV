@@ -4,6 +4,8 @@
 
 I build APIs, payment SDKs and mobile experiences, with professional experience in banking technology and production integration support.
 
+A space-inspired personal portfolio, built around curiosity and professional experience.
+
 ![Personal portfolio preview](docs/screenshots/portfolio-motion.gif)
 
 [Download CV](downloads/Yazan_AlHasani_Profile.pdf) · [LinkedIn](https://www.linkedin.com/in/yazan-al-hasani-70a460234/) · [Email](mailto:yazanalhasani998@gmail.com)
