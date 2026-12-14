@@ -27,10 +27,12 @@ personal financial records.
 From the repository root:
 
 ```sh
-python3 -m http.server 8088
+python3 tools/serve_preview.py --port 8088
 ```
 
-Open `http://localhost:8088/`. No package build is required.
+Open `http://localhost:8088/`. No package build is required. The preview handler
+blocks dotfiles, Git metadata, paths resolving outside the project and directory
+listings. Bind to `0.0.0.0` only when an authenticated preview route requires it.
 
 ## Publication
 
