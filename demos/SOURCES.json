@@ -1,0 +1,157 @@
+[
+  {
+    "project": "E-Commerce-Application",
+    "source": "src/app/wwwroot/index.html",
+    "sha256": "dd6a8cef03056ac2c6eb68e5a105acc75efafaaacfcfd40b9962999f7a013629"
+  },
+  {
+    "project": "E-Commerce-Application",
+    "source": "src/app/wwwroot/login.html",
+    "sha256": "2c7021b75256ceb683933f5db5639d2cceaa8155bf9f282614fd68e20504cd88"
+  },
+  {
+    "project": "E-Commerce-Application",
+    "source": "src/app/wwwroot/checkout.html",
+    "sha256": "1f8fab77faf45eaa2f5751319c876ffa430734da8272164daca0046a43b6b618"
+  },
+  {
+    "project": "E-Commerce-Application",
+    "source": "src/app/wwwroot/add-product.html",
+    "sha256": "4611eac91f356ad7ee44f616828f74c26414d2cbef95026de7aec3db05f05a34"
+  },
+  {
+    "project": "E-Commerce-Application",
+    "source": "src/app/wwwroot/admin.html",
+    "sha256": "467b8da94431aa878f0c4cf41657175e9b1e2d25723647c1c867edc895b8528a"
+  },
+  {
+    "project": "E-Commerce-Application",
+    "source": "src/app/wwwroot/cart.html",
+    "sha256": "e08fd424b5c49727d0f5b805672169a0b9096a77da0fc0b28f8c18e8a428f6b2"
+  },
+  {
+    "project": "E-Commerce-Application",
+    "source": "src/app/wwwroot/register.html",
+    "sha256": "c944fb01026812bb90d490252b55b6f6729738c572790365edd445ac3bb618db"
+  },
+  {
+    "project": "E-Commerce-Application",
+    "source": "src/app/wwwroot/css/styles.css",
+    "sha256": "b3c40377c5bcf6b38f44e18c21b8cd088ce26df89ff1868715fec5a9003aa730"
+  },
+  {
+    "project": "E-Commerce-Application",
+    "source": "src/app/wwwroot/images/images.png",
+    "sha256": "9deb580c62cf16b0d2c7a7f7ded185e4639575f5fd4a53be1b6411ec04b27e75"
+  },
+  {
+    "project": "E-Commerce-Application",
+    "source": "src/app/wwwroot/images/download2.jfif",
+    "sha256": "8036c11736e9121e547a79506d2cdc4a57ec67c3aecb7b7045027e073aca6265"
+  },
+  {
+    "project": "E-Commerce-Application",
+    "source": "src/app/wwwroot/images/super-mario-bros-minimalism-wallpaper-preview.jpg",
+    "sha256": "d7a5e4ad6f323580d8dbb92b8e5fffb46a4eaa477eeaa08271ef3c7d68431ee7"
+  },
+  {
+    "project": "E-Commerce-Application",
+    "source": "src/app/wwwroot/images/iphone.jfif",
+    "sha256": "ccf1757dd2e7d56d35306bf720ee923e55b847db9db1a7fae1b988d14870bd26"
+  },
+  {
+    "project": "E-Commerce-Application",
+    "source": "src/app/wwwroot/images/3298618.png",
+    "sha256": "fd9c535106ecd9763eef54ad5c3f8d2e64631996c8ef22d471fb501a08514576"
+  },
+  {
+    "project": "E-Commerce-Application",
+    "source": "src/app/wwwroot/images/PC.jfif",
+    "sha256": "84273b3d75c42b57901497c00a2f0ce0e053b11f6abd348e755448c44bd58c5d"
+  },
+  {
+    "project": "E-Commerce-Application",
+    "source": "src/app/wwwroot/images/mouse.jfif",
+    "sha256": "3a8cb3c9cf551c277ba85960e41aa0d4fe2cfe09f05d8e024152aedaccec87da"
+  },
+  {
+    "project": "E-Commerce-Application",
+    "source": "src/app/wwwroot/images/PC2.jfif",
+    "sha256": "6e2fabe86dd667a8ac79e56d6a8086165eb1cb68bcb6b656fff25bce4960f0e3"
+  },
+  {
+    "project": "E-Commerce-Application",
+    "source": "src/app/wwwroot/images/Laptop.jfif",
+    "sha256": "cf3b7c5c31ae29772ba51842401128124815b07dbe333049c803d1509a23e58a"
+  },
+  {
+    "project": "E-Commerce-Application",
+    "source": "src/app/wwwroot/images/608095.png",
+    "sha256": "115692e92583fdcfa7d7f6db88a6b655d7ec9ddbb7589e7d9b82d470012e9702"
+  },
+  {
+    "project": "E-Commerce-Application",
+    "source": "src/app/wwwroot/images/login.png",
+    "sha256": "bf11bd0d3bc3bb588dbb10f65dc82a11022485463dccf08c8a6cb192dc1ea130"
+  },
+  {
+    "project": "E-Commerce-Application",
+    "source": "src/app/wwwroot/js/main.js",
+    "sha256": "183b26f9797c1709a3082ffa5fb6262dbdf01454182718c89ac65e129ef9b5e0"
+  },
+  {
+    "project": "TaskManagementSystem",
+    "source": "src/api/wwwroot/index.html",
+    "sha256": "18d33fa127cf439c5d3c1b991ae33b36ce24ff3b8bd6c0736a23418496d8b388"
+  },
+  {
+    "project": "TaskManagementSystem",
+    "source": "src/api/wwwroot/app.js",
+    "sha256": "b8eeb99304ad13e30d99a8f44d6e75a00a5c0be888033f219b838ce412d335c0"
+  },
+  {
+    "project": "TaskManagementSystem",
+    "source": "src/api/wwwroot/styles.css",
+    "sha256": "f54b614886f19e04923310e6778506ec11773fc2594b76e0c8330a644fdc2b87"
+  },
+  {
+    "project": "TaskManagementSystem",
+    "source": "src/api/wwwroot/Register.html",
+    "sha256": "361356b4e369250286663723de968c88af4cf6f502d61e02e313bfafff6a12e6"
+  },
+  {
+    "project": "XOGame",
+    "source": "web/index.html",
+    "sha256": "f15c4f3ff5494f0e7b070283e75dfcde774a42bb927ff2cd4936863d5240bde5"
+  },
+  {
+    "project": "XOGame",
+    "source": "web/app.js",
+    "sha256": "7000b128a5bd10f1bea40af966c8bb0c19c40896c840211a102d4e93d5bc827e"
+  },
+  {
+    "project": "XOGame",
+    "source": "web/rules.js",
+    "sha256": "741391ac94f78735933fb4c73d7257542ba95700c0d172841799749404d2abad"
+  },
+  {
+    "project": "XOGame",
+    "source": "web/style.css",
+    "sha256": "1d2c3c6f0ebb42156ecd3d40ac6ac628953746f3500b78cb55a3c0ca2556c4f0"
+  },
+  {
+    "project": "Weather-Application",
+    "source": "src/app/wwwroot/css/site.css",
+    "sha256": "8f2044091548ddcbd4e05012fc0a45173a605ad1ff35b59ec273ca8ad4815c84"
+  },
+  {
+    "project": "Weather-Application",
+    "source": "src/app/wwwroot/js/site.js",
+    "sha256": "14853daf202bc169b130ba9ab23d58644ae304c8e74b390ebbaf079ee1f97ba6"
+  },
+  {
+    "project": "Weather-Application",
+    "source": "src/app/Views/Home/Index.cshtml",
+    "sha256": "c921abb4b8477be0e038422afbb2900d3ee95039c6c6b7253d17764267cb3bcf"
+  }
+]
