@@ -1,46 +1,46 @@
-# Yazan Al Hasani — Portfolio
+# Yazan Al Hasani
 
-A personal portfolio focused on .NET development, API integration and mobile experiences.
+**Software Programmer · .NET & API Integration · Muscat, Oman**
 
-![Actual portfolio interaction recording](docs/screenshots/portfolio-motion.gif)
+I build APIs, payment SDKs and mobile experiences, with professional experience in banking technology and production integration support.
 
-[Static homepage preview](docs/screenshots/portfolio-cover.png) · [Mobile preview](docs/screenshots/portfolio-mobile.png)
+![Personal portfolio preview](docs/screenshots/portfolio-motion.gif)
 
-![Wuduh interface gallery with fictional demonstration records](docs/screenshots/portfolio-interface-gallery.png)
+[Download CV](downloads/Yazan_AlHasani_Profile.pdf) · [LinkedIn](https://www.linkedin.com/in/yazan-al-hasani-70a460234/) · [Email](mailto:yazanalhasani998@gmail.com)
 
-## Experience and personal work
+## Professional experience
 
-Professional experience is described at an industry level, with no employer or client identities. Five personal projects have dedicated case studies: Commerce, Task Management, Weather, Wuduh and Rawq. Public web samples use clearly labelled demonstration modes; the private mobile project is illustrated with real interface captures containing fictional demonstration records. Its application source and personal records are not embedded.
+**Software Programmer · Banking & payment technology · 2024–Present**
 
-The interface includes an animated systems illustration with three interactive workflows, an experience explorer, a four-screen mobile gallery with keyboard-accessible previews, scroll reveals, reading progress, project filters and case-study dialogs. Light/dark preference and motion controls persist locally, and reduced-motion settings are respected.
+- Independently designed, developed and deployed a payment SDK adopted by an external company for live transaction processing.
+- Delivered three customer-facing mobile and mPOS applications.
+- Supported live GRG integrations at two banks through integration testing, log analysis and technical troubleshooting.
+- Worked across API contracts, third-party services, authentication, KYC/eKYC, UAT, documentation and production support.
 
-## Source
+## Skills
 
-- `index.html`, `projects.html`: homepage and project directory.
-- `style.css`, `script.js`: responsive styling and interactions.
-- `assets/work/`: real captures of the public personal applications.
-- `downloads/`: web profile without employer identity or telephone number. The complete professional CV is maintained separately.
-- `demos/`: public frontend copies with source hashes.
-- `tools/sync_demos.py`: refresh samples from sibling public checkouts.
+**Backend & data:** C#, .NET, ASP.NET Core, ASP.NET MVC, Entity Framework, SQL Server and T-SQL.
 
-## Preview locally
+**Integration:** REST, SOAP, JSON, SDK development, JWT, OAuth 2.0, digital certificates, Swagger and Postman.
 
-```sh
-python3 -m http.server 8088
-```
+**Mobile & web:** Flutter, Dart, JavaScript, HTML and CSS.
 
-Open `http://localhost:8088/`. No package build is required.
+## Education
 
-## Publishing status
+**BSc in Computer Science · Sultan Qaboos University · 2024**
 
-Public portfolio publishing is paused. The GitHub Pages workflow uploads only `private-placeholder/`, which displays an unavailable page. The portfolio source is retained here for review and local preview.
+Languages: Arabic and English.
 
-## Checks
+## Selected personal projects
 
-Browser checks exercise filtering, case-study dialogs, image loading, theme persistence and 360/390/768/1440px layouts. Public demos are tested independently of production backends. [Test instructions](tests/README.md)
+| Project | Focus |
+|---|---|
+| [Commerce](https://github.com/Yaz001/E-Commerce-Application) | Storefront and ASP.NET Core APIs |
+| [Task Management](https://github.com/Yaz001/TaskManagementSystem) | Task workflows, API and Windows companion |
+| [Weather](https://github.com/Yaz001/Weather-Application) | Responsive forecast experience |
+| [Wuduh](https://github.com/Yaz001/Wuduh-app-) | Local-first personal finance application |
+| [Rawq](https://github.com/Yaz001/Flutter-IOS-Build-Rawq) | Chalet-management product presentation and iOS build tooling |
 
-## Contact
+Each project repository contains its own interface presentation and technical details.
 
-[yazanalhasani998@gmail.com](mailto:yazanalhasani998@gmail.com) · [GitHub](https://github.com/Yaz001)
-
-Rawq is presented through original product artwork and a responsive Arabic browser showcase with fictional local data. Its presentation source is mirrored from `Yaz001/Flutter-IOS-Build-Rawq/showcase/`; the original Flutter app source is not bundled.
+[Portfolio homepage preview](docs/screenshots/portfolio-cover.png) · [Development guide](docs/DEVELOPMENT.md)
