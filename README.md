@@ -10,7 +10,7 @@ A personal portfolio focused on .NET development, API integration and mobile exp
 
 ## Experience and personal work
 
-Professional experience is described at an industry level, with no employer or client identities. Four personal projects have dedicated case studies: Commerce, Task Management, Weather and Wuduh. Public web samples use clearly labelled demonstration modes; the private mobile project is illustrated with real interface captures containing fictional demonstration records. Its application source and personal records are not embedded.
+Professional experience is described at an industry level, with no employer or client identities. Five personal projects have dedicated case studies: Commerce, Task Management, Weather, Wuduh and Rawq. Public web samples use clearly labelled demonstration modes; the private mobile project is illustrated with real interface captures containing fictional demonstration records. Its application source and personal records are not embedded.
 
 The interface includes an animated systems illustration with three interactive workflows, an experience explorer, a four-screen mobile gallery with keyboard-accessible previews, scroll reveals, reading progress, project filters and case-study dialogs. Light/dark preference and motion controls persist locally, and reduced-motion settings are respected.
 
@@ -42,3 +42,5 @@ Browser checks exercise filtering, case-study dialogs, image loading, theme pers
 ## Contact
 
 [yazanalhasani998@gmail.com](mailto:yazanalhasani998@gmail.com) · [GitHub](https://github.com/Yaz001)
+
+Rawq is presented through original product artwork and a responsive Arabic browser showcase with fictional local data. Its presentation source is mirrored from `Yaz001/Flutter-IOS-Build-Rawq/showcase/`; the original Flutter app source is not bundled.

@@ -7,9 +7,9 @@ def check_layout(page):
 
 def run(page, base):
     page.goto(base+'/',wait_until='networkidle')
-    expect(page.locator('[data-kind]')).to_have_count(4)
+    expect(page.locator('[data-kind]')).to_have_count(5)
     page.get_by_role('button',name='Mobile',exact=True).click()
-    expect(page.locator('[data-kind]:visible')).to_have_count(1)
+    expect(page.locator('[data-kind]:visible')).to_have_count(2)
     page.get_by_role('button',name='Read the case study').last.click()
     expect(page.locator('#case-dialog')).to_be_visible()
     page.keyboard.press('Escape')
@@ -24,7 +24,7 @@ def run(page, base):
     for width in [360,390,768,1440]:
         page.set_viewport_size({'width':width,'height':900});check_layout(page)
     page.goto(base+'/projects.html',wait_until='networkidle')
-    expect(page.locator('[data-kind]')).to_have_count(4)
+    expect(page.locator('[data-kind]')).to_have_count(5)
     assert page.locator('a[href*=SimpleRestApi]').count()==0
     check_layout(page)
 

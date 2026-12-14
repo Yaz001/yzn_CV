@@ -1,0 +1,12 @@
+{
+  "source_repository": "Yaz001/Flutter-IOS-Build-Rawq",
+  "source_directory": "showcase",
+  "purpose": "Interactive product presentation based on author-provided app views; fictional browser-local data",
+  "files": {
+    "index.html": "c76ccd1662509d06b817e76f4c5109c750c83499f57cc813eca2219a58dbd201",
+    "app.js": "781bfe75906c219820e3b73ce94b68abb0ef090a608ce50e7c22503f610e42c9",
+    "style.css": "00dc0c37a342e4c01a40bf2f6bbcd3829e88451bca2c2b7fbd3f092a03810b5e",
+    "assets/chalet-illustration.png": "3d7a10c2d4253809297d4fadcabc8a03e4200418455626222224a63e4a4198e2"
+  },
+  "source_commit": "b629131"
+}

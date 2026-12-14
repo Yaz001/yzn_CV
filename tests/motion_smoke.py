@@ -7,7 +7,7 @@ def run():
   b=p.chromium.launch(executable_path=os.environ.get('CHROMIUM_PATH','/usr/bin/chromium'),headless=True,args=['--no-sandbox'])
   page=b.new_page(viewport={'width':1440,'height':1000});errors=[];page.on('pageerror',lambda error:errors.append(str(error)))
   page.goto(base,wait_until='networkidle')
-  expect(page.locator('[data-kind]')).to_have_count(4)
+  expect(page.locator('[data-kind]')).to_have_count(5)
   expect(page.locator('[data-screen]')).to_have_count(4)
   page.get_by_role('button',name='Flutter',exact=True).click();expect(page.locator('#lab-title')).to_have_text('A useful flow, close to the user.')
   page.get_by_role('button',name='Run the illustration').click();expect(page.locator('#lab-status')).to_have_text('Illustration complete')
